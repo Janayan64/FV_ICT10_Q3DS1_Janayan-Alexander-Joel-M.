@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3RD QTR D1</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.8.1/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<style>
+    h1{
+        align-content: center;
+			text-align: center;
+            color: white;
+        }
+    body{
+        background-color: pink;
+    }
+    button{
+        color: lavender;
+        background-color: rgb(138, 58, 138);
+
+    }
+    
+</style>
+</head>
+<body>
+<h1>Average Calculator</h1>
+
+<label>Score1:</label>
+<input type="number" id="sc1re">
+<label>Score2:</label>
+<input type="number" id="sc2re">
+
+<button py-click="compute">Compute</button>
+
+<p>Average: <span id="average"></span></p>
+<p>Result: <span id="result"></span></p>
+
+
+</body>
+<script type="py" src="main.py"></script>
